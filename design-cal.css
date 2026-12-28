@@ -1,0 +1,45 @@
+/* Design im Stil von termin.ob5.dev (cal.com), 2026-12-28
+   Nur Knöpfe, Schrift und Schriftfarben – Layout und Flächen aus styles.css bleiben unverändert.
+   Zurücksetzen: in index.html die Zeile mit design-cal.css entfernen. */
+@font-face { font-family: "Inter"; src: url(assets/fonts/inter.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Cal Sans"; src: url(assets/fonts/calsans.woff2) format("woff2"); font-weight: 600; font-display: swap; }
+
+:root {
+  --text: #d4d4d4; --accent: #fafafa;
+  --cal-card: #171717; --cal-line: #262626; --cal-line2: #404040;
+  --cal-fg: #fafafa; --cal-mut: #a3a3a3;
+  --cal-brand: #ffffff; --cal-brandtxt: #000000; --cal-brandhover: #e1e1e1;
+}
+
+/* Schrift */
+body { font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
+.bar-text { font-size: 16px; color: var(--cal-fg); }
+.hero-name { color: var(--cal-fg); }
+.kicker { font-family: "Cal Sans", "Inter", sans-serif; font-weight: 600; text-transform: none; letter-spacing: .01em; font-size: 26px; color: var(--cal-fg); }
+.bio { color: var(--text); }
+.footer, .footer a { color: var(--cal-mut); }
+
+/* Termin-Knopf wie der Hauptknopf in cal.com */
+.qxCTlb {
+  background: var(--cal-brand) !important; color: var(--cal-brandtxt) !important;
+  border: 1px solid var(--cal-brand) !important; border-radius: 10px !important;
+  font-family: "Inter", system-ui, sans-serif !important; font-size: 14px; padding: 10px 16px !important;
+}
+.qxCTlb:hover { background: var(--cal-brandhover) !important; border-color: var(--cal-brandhover) !important; }
+
+/* Kontaktknöpfe und Leiste unten wie Zweitknöpfe in cal.com */
+.contact a {
+  background: var(--cal-card); color: var(--cal-fg); border: 1px solid var(--cal-line2);
+  border-radius: 10px; box-shadow: none; font-weight: 600; font-size: 15px;
+}
+.contact a:hover { background: var(--cal-line); }
+.contact .icon { fill: var(--cal-fg); }
+.nav-btn { background: var(--cal-card); color: var(--cal-fg); border: 1px solid var(--cal-line2); border-radius: 12px; font-weight: 600; font-size: 12px; }
+.nav-icon { fill: var(--cal-fg); }
+
+/* Qualifikationen und Zertifikate (nur hr) */
+.kicker { font-size: 22px; }
+.quals { color: var(--cal-fg); font-size: 14px; }
+.certs li { border-color: var(--cal-line); }
+.certs strong { color: var(--cal-fg); font-weight: 600; }
+.certs span { color: var(--cal-mut); opacity: 1; }
