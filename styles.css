@@ -137,6 +137,25 @@ body {
   text-transform: uppercase;
 }
 
+.badges {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  padding: 0;
+  margin: -6px 0 20px;
+}
+
+.badges li {
+  border: 1px solid rgba(232, 232, 232, 0.35);
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  color: var(--text);
+}
+
 .bio {
   color: var(--text);
   line-height: 1.8;
